@@ -1,3 +1,6 @@
+<style>
+.accent { color: #e8768f; font-weight: bold; }
+</style>
 # 鍛錬シミュレーション 根拠データ
 ## 基本実装メモ
 
@@ -20,7 +23,10 @@
 * 端数切捨て（ランダムパラメータの正負にかかわらず）
 * ~~+11は存在するの？~~<span class="accent">情報いただきました</span>
 
-[https://twitter.com/zonu_mabadi/status/578160979470462977:embed#@miramiku 鍛錬は+10でカンストで、それをさらに鍛錬しようと選ぶと、「鍛錬できません」って返ってくるよ。と、聞きました！]
+> @miramiku 鍛錬は+10でカンストで、それをさらに鍛錬しようと選ぶと、「鍛錬できません」って返ってくるよ。と、聞きました！
+> 
+> from: ぞぬ [‏@zonu_mabadi](https://twitter.com/zonu_mabadi)  
+> tweet url: https://twitter.com/zonu_mabadi/status/578160979470462977
 
 ### 耐久値・硬度・GP（数式）
 [tex:{
