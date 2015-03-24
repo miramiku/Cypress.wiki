@@ -1,6 +1,3 @@
-<style>
-.accent { color: #e8768f; font-weight: bold; }
-</style>
 # 鍛錬シミュレーション 根拠データ
 ## 基本実装メモ
 
@@ -10,7 +7,7 @@
 * 鍛錬可能 -> Poor, Normal, Good, Master
 * 鍛錬不可 -> Legend, Artifact
 
-## 鍛錬上昇値計算
+## 鍛錬値データ
 ### 性能（物理・魔法，攻撃力・防御力）
 
 | 鍛錬値 |  +1  |  +2  |  +3  |  +4  |  +5  |  +6  |  +7  |  +8  |  +9  | +10  |
@@ -21,7 +18,7 @@
 * シミュレーションではランダムパラメータとユニーク特性値は考慮しない（予定）
 
 * 端数切捨て（ランダムパラメータの正負にかかわらず）
-* ~~+11は存在するの？~~<span class="accent">情報いただきました</span>
+* ~~+11は存在するの？~~ **情報いただきました**
 
 > @miramiku 鍛錬は+10でカンストで、それをさらに鍛錬しようと選ぶと、「鍛錬できません」って返ってくるよ。と、聞きました！
 > 
@@ -29,20 +26,11 @@
 > tweet url: https://twitter.com/zonu_mabadi/status/578160979470462977
 
 ### 耐久値・硬度・GP（数式）
-[tex:{
-\displaystyle
-{\rm durability}_{F} = \left\lfloor base \times ( 1 + \frac{F}{10} ) \right\rfloor
-}]
+![\displaystyle {\rm durability}_{F} = \left\lfloor base \times ( 1 + \frac{F}{10} ) \right\rfloor](http://chart.apis.google.com/chart?cht=tx&chl=%5Cdisplaystyle%7B%5Crm%20durability%7D_%7BF%7D%20%3D%20%5Cleft%5Clfloor%20base%20%5Ctimes%20(%201%20%2B%20%5Cfrac%7BF%7D%7B10%7D%20)%20%5Cright%5Crfloor)
 
-[tex:{
-\displaystyle
-{\rm hardness}_{F} = base + \left\lfloor \frac{F}{5} \right\rfloor
-}]
+![\displaystyle {\rm hardness}_{F} = base + \left\lfloor \frac{F}{5} \right\rfloor](http://chart.apis.google.com/chart?cht=tx&chl=%5Cdisplaystyle%20%7B%5Crm%20hardness%7D_%7BF%7D%20%3D%20base%20%2B%20%5Cleft%5Clfloor%20%5Cfrac%7BF%7D%7B5%7D%20%5Cright%5Crfloor)
 
-[tex:{
-\displaystyle
-{\rm gp}_{F}= base + t \times F \qquad t : 5 ({\rm Small}), 10 ({\rm Medium}), 15 ({\rm Large})
-}]
+![\displaystyle {\rm gp}_{F}= base + t \times F \qquad t : 5 ({\rm Small}), 10 ({\rm Medium}), 15 ({\rm Large})](http://chart.apis.google.com/chart?cht=tx&chl=%5Cdisplaystyle%20%7B%5Crm%20gp%7D_%7BF%7D%3D%20base%20%2B%20t%20%5Ctimes%20F%20%5Cqquad%20t%20%3A%205%20(%7B%5Crm%20Small%7D)%2C%2010%20(%7B%5Crm%20Medium%7D)%2C%2015%20(%7B%5Crm%20Large%7D)%0A)
 
 * GPの上昇量に関していくつか抜き取り検査をしたところ確からしいことを確認
 
