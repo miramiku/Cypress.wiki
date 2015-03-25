@@ -22,7 +22,7 @@
 
 > @miramiku 鍛錬は+10でカンストで、それをさらに鍛錬しようと選ぶと、「鍛錬できません」って返ってくるよ。と、聞きました！
 >
-> from: ぞぬ [‏@zonu_mabadi](https://twitter.com/zonu_mabadi)
+> from: ぞぬ [@zonu_mabadi](https://twitter.com/zonu_mabadi)
 > tweet url: https://twitter.com/zonu_mabadi/status/578160979470462977
 
 ### 耐久値・硬度・GP（数式）
