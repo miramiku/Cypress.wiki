@@ -34,6 +34,7 @@
 ![\displaystyle {\rm gp}_{F}= base + t \times F \qquad t : 5 ({\rm Small}), 10 ({\rm Medium}), 15 ({\rm Large})](http://chart.apis.google.com/chart?cht=tx&chl=%5Cdisplaystyle%20%7B%5Crm%20gp%7D_%7BF%7D%3D%20base%20%2B%20t%20%5Ctimes%20F%20%5Cqquad%20t%20%3A%205%20(%7B%5Crm%20Small%7D)%2C%2010%20(%7B%5Crm%20Medium%7D)%2C%2015%20(%7B%5Crm%20Large%7D)%0A)
 
 * GPの上昇量に関していくつか抜き取り検査をしたところ確からしいことを確認
+* 装飾品で耐久値・硬度が存在しないものは強化しても当然変化しない
 
 ### 重量
 | 鍛錬値 | ~ 0.19 |    ~ 0.39 |    ~ 0.99 |    ~ 1.99 |    ~ 3.99 |    4.00 ~ |
