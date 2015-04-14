@@ -14,11 +14,27 @@
 | クラウン     | CLO  |      256 |
 | アルケミスト | ALC  |      512 |
 
-Figure1 （MAG なし）<br>
+Figure 1 （頑丈なフルフィンガー）<br>
 ![outMAG](https://github.com/miramiku/Cypress/wiki/img/evidences/outMAG.png)
+（用差し替え：えぐれた兜/無いよしましの兜/刀傷まみれの鎧）
 
-Figure2 （MAG あり）<br>
+
+Figure 2 （ルーキーズバックラー）<br>
 ![inMAG](https://github.com/miramiku/Cypress/wiki/img/evidences/inMAG.png)
+
+Figure 1 で MAG を除く 8 職の順序が確定。
+````
+FIG -> THI -> PRI -> SAM -> NIN -> BIS -> LOR -> CLO
+````
+
+Figure 2 により MAG は THI と PRI の間に入るとわかる。よって以下の通りの順序になる。
+````
+FIG -> THI -> MAG -> PRI -> SAM -> NIN -> BIS -> LOR -> CLO
+````
+
+なお ALC は現時点で未実装であり名前も推測である。
+最新の CLO が追加された位置から同様に末尾に追加されると推測した。
+現時点において Cypress には ALC は組み込まれておらず、実際の実装を待って適切な位置に必要であれば既存のプログラムも変更する。
 
 ## 品質
 | 品質     | id 値 |
@@ -30,11 +46,12 @@ Figure2 （MAG あり）<br>
 | Legend   |     4 |
 | Artifact |     5 |
 
+レアリティ―の低い順から順序・ id 番号付け。公知の事実でありエビデンスなし。
+
 ## 装備種別
 ````
 武器 -> 防具 -> 装飾品
 ````
-
 
 | 装備種別 | 種別 id | 備考       |
 | :------- | :-----: | :--------- |
@@ -99,6 +116,8 @@ Figure2 （MAG あり）<br>
 |          |      58 | _<予約域>_ |
 |          |      59 | _<予約域>_ |
 |          |      60 | _<予約域>_ |
+
+
 
 
 ## アライメント
