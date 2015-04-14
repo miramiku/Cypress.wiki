@@ -14,6 +14,8 @@
 | クラウン     | CLO  |      256 |
 | アルケミスト | ALC  |      512 |
 
+![inMAG](https://github.com/miramiku/Cypress/wiki/img/evidences/inMAG.png)
+
 ## 品質
 | 品質     | id 値 |
 | :------- | ----: |
