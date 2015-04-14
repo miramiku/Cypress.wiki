@@ -14,6 +14,10 @@
 | クラウン     | CLO  |      256 |
 | アルケミスト | ALC  |      512 |
 
+Figure1 （MAG なし）<br>
+![outMAG](https://github.com/miramiku/Cypress/wiki/img/evidences/outMAG.png)
+
+Figure2 （MAG あり）<br>
 ![inMAG](https://github.com/miramiku/Cypress/wiki/img/evidences/inMAG.png)
 
 ## 品質
