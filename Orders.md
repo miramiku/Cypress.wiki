@@ -16,7 +16,7 @@
 
 Figure 1 （頑丈なフルフィンガー）<br>
 ![outMAG](https://github.com/miramiku/Cypress/wiki/img/evidences/outMAG.png)
-（用差し替え：えぐれた兜/無いよしましの兜/刀傷まみれの鎧）
+（用差し替え：えぐれた兜/無いよしましの兜/刃傷まみれの鎧）
 
 
 Figure 2 （ルーキーズバックラー）<br>
