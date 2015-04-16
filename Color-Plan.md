@@ -20,7 +20,7 @@
 | ![][620]         | PANTONE 620 CP                      | [透過] Good                       | ゴールド。Poor と補色関係                                 |
 | ![][2925]        | PANTONE 2925 CP                     | [透過] Master                     | 青。（他色と関係なし）                                    |
 | ![][348]         | PANTONE 348 CP                      | [透過] Legend                     | 緑。Artifact と補色関係                                   |
-| ![][7418]        | PANTONE 7418 CP                     | [透過] Artifact                   | 赤。Artifact と補色関係                                   |
+| ![][7418]        | PANTONE 7418 CP                     | [透過] Artifact                   | 赤。Legend と補色関係                                   |
 
 ※ 文字色は濃い背景であるから実際ではここのカラーチップで見えるよりより暗く見えてしまう
 
