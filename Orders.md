@@ -149,6 +149,12 @@ Lawful -> Chaos -> Neutral
 （生命） -> 輪廻 -> 秩序 -> 混沌
 ````
 
+ステータスウィンドウのソウルマテリアル掲載順。
+
+Figure 7 （ソウルマテリアル）<br>
+![inMAG](https://github.com/miramiku/Cypress/wiki/img/evidences/SoulMaterialOrder.png)
+
+
 ## 攻防
 ````
 攻撃 -> 防御
@@ -161,15 +167,28 @@ Lawful -> Chaos -> Neutral
 斬 -> 打 -> 突
 ````
 
+装備データの物理属性掲載順。
+
+Figure 8 （物理属性）<br>
+![inMAG](https://github.com/miramiku/Cypress/wiki/img/evidences/PhysicalAttributes.png)
+
 ## ステータス
 ````
-HP -> MP -> STR -> VIT -> DEX -> AGI -> INT -> PIE -> LUK
+HP -> MP -> (GP) -> (OD) -> STR -> VIT -> DEX -> AGI -> INT -> PIE -> LUK
 ````
+
+ステータスウィンドウのステータス特性掲載順。
+
+Figure 9 （ステータス特性）<br>
+![inMAG](https://github.com/miramiku/Cypress/wiki/img/evidences/StatusProperties.png)
 
 ## 魔法属性
 ````
 火 -> 水 -> 風 -> 地 -> 光 -> 闇
 ````
+
+Figure 10 （魔法属性）<br>
+![inMAG](https://github.com/miramiku/Cypress/wiki/img/evidences/MagicAttributes.png)
 
 ## 状態異常耐性
 ````
