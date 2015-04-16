@@ -200,6 +200,9 @@ Figure 10 （魔法属性）<br>
 精神系状態異常：睡眠 -> 沈黙 -> 魅了 -> 混乱 -> 恐怖
 ````
 
+Figure 11 （魔法属性）<br>
+![inMAG](https://github.com/miramiku/Cypress/wiki/img/evidences/Resists.png)
+
 ## フラグ
 ````
 Unables -> Blesses
