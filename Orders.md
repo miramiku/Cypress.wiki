@@ -187,6 +187,9 @@ Figure 9 （ステータス特性）<br>
 火 -> 水 -> 風 -> 地 -> 光 -> 闇
 ````
 
+ステータスウィンドウのステータス特性掲載順。<br>
+注：装備データには防御魔法属性が上に書かれているが Cypress では `攻 -> 防` の順で掲載する。
+
 Figure 10 （魔法属性）<br>
 ![inMAG](https://github.com/miramiku/Cypress/wiki/img/evidences/MagicAttributes.png)
 
