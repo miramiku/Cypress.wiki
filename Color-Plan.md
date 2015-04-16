@@ -7,7 +7,7 @@
 | ![][7686]        | PANTONE 7686 CP                     | [透過] ヘッダー                   | 40% 透過                                                  |
 | ![][Black]       | PANTONE Black CP                    | [透過] ヘッダーの影               | 冷静で知的な印象を与える濃い青。実際は 40% 透過されている |
 | ![][d0d0d0]      | _horizonLineColor_                  | カード内区切り                    | 明るめの灰色                                              |
-| ![][ffffff]      | white                               | [文字色] 前景色                   | Wizardr の世界観に合わせて白文字                          |
+| ![][ffffff]      | white                               | [文字色] 前景色                   | Wizardry の世界観に合わせて白文字                          |
 | ![][2905]        | PANTONE 2905 CP                     | [文字色] リンク                   | 濃い背景でも視認性を高くするために明度の高い青色          |
 | ![][14-6340]     | PANTONE 14-6340 TPX Spring Bouquet  | [文字色] Positive Color           | 黄緑よりの緑（Negative Color と補色に近い関係）           |
 | ![][16-1723]     | PANTONE 16-1723 TPX Confetti        | [文字色] Negative Color           | ピンクよりの赤（Positive Color と補色に近い関係）         |
