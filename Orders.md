@@ -15,10 +15,10 @@
 | アルケミスト | ALC  |      512 |
 
 Figure 1 （無いよりましな兜）<br>
-![outMAG](https://github.com/miramiku/Cypress/wiki/img/evidences/outMAG.png)
+![](https://github.com/miramiku/Cypress/wiki/img/evidences/outMAG.png)
 
 Figure 2 （ルーキーズバックラー）<br>
-![inMAG](https://github.com/miramiku/Cypress/wiki/img/evidences/inMAG.png)
+![](https://github.com/miramiku/Cypress/wiki/img/evidences/inMAG.png)
 
 Figure 1 で MAG を除く 8 職の順序が確定。
 ````
@@ -118,24 +118,24 @@ FIG -> THI -> MAG -> PRI -> SAM -> NIN -> BIS -> LOR -> CLO
 装備種別の順序はオークションの「検索条件」を元にしている。
 
 Figure 3 （大分類）<br>
-![inMAG](https://github.com/miramiku/Cypress/wiki/img/evidences/TypeMjorOrder.png)
+![](https://github.com/miramiku/Cypress/wiki/img/evidences/TypeMjorOrder.png)
 
 ※ 名称変更：アクセサリ -> 装飾品<br>
 「装飾鍛錬石」があるように「アクセサリ」より「装飾品」とする方が統一感があるなど。
 
 Figure 4 （武器）<br>
-![inMAG](https://github.com/miramiku/Cypress/wiki/img/evidences/WeaponsOrder.png)
+![](https://github.com/miramiku/Cypress/wiki/img/evidences/WeaponsOrder.png)
 
 ※ 順序変更：矢・銃弾<br>
 矢と銃弾はそれぞれ弓と銃に密接に関連する装備種別であるためそれぞれ隣接させた。
 
 Figure 5 （防具）<br>
-![inMAG](https://github.com/miramiku/Cypress/wiki/img/evidences/GuardsOrder.png)
+![](https://github.com/miramiku/Cypress/wiki/img/evidences/GuardsOrder.png)
 
 順序に変更はないが各装備部位について装備データについて記載されいてる内容に細分化。各部位内での順序は各職業（基本職）向けで職業オーダーによる（同グレード内で防御力の高い順）。ただし、盾に関しては小型盾から順にする。また、「マント」に関しては装備データにある記載に合わせて「外套」に変更。
 
 Figure 6 （装飾品）<br>
-![inMAG](https://github.com/miramiku/Cypress/wiki/img/evidences/AccessoriesOrder.png)
+![](https://github.com/miramiku/Cypress/wiki/img/evidences/AccessoriesOrder.png)
 
 
 ## アライメント
@@ -152,7 +152,7 @@ Lawful -> Chaos -> Neutral
 ステータスウィンドウのソウルマテリアル掲載順。
 
 Figure 7 （ソウルマテリアル）<br>
-![inMAG](https://github.com/miramiku/Cypress/wiki/img/evidences/SoulMaterialOrder.png)
+![](https://github.com/miramiku/Cypress/wiki/img/evidences/SoulMaterialOrder.png)
 
 
 ## 攻防
@@ -170,7 +170,7 @@ Figure 7 （ソウルマテリアル）<br>
 装備データの物理属性掲載順。
 
 Figure 8 （物理属性）<br>
-![inMAG](https://github.com/miramiku/Cypress/wiki/img/evidences/PhysicalAttributes.png)
+![](https://github.com/miramiku/Cypress/wiki/img/evidences/PhysicalAttributes.png)
 
 ## ステータス
 ````
@@ -180,7 +180,7 @@ HP -> MP -> (GP) -> (OD) -> STR -> VIT -> DEX -> AGI -> INT -> PIE -> LUK
 ステータスウィンドウのステータス特性掲載順。
 
 Figure 9 （ステータス特性）<br>
-![inMAG](https://github.com/miramiku/Cypress/wiki/img/evidences/StatusProperties.png)
+![](https://github.com/miramiku/Cypress/wiki/img/evidences/StatusProperties.png)
 
 ## 魔法属性
 ````
@@ -191,7 +191,7 @@ Figure 9 （ステータス特性）<br>
 注：装備データには防御魔法属性が上に書かれているが Cypress では `攻 -> 防` の順で掲載する。
 
 Figure 10 （魔法属性）<br>
-![inMAG](https://github.com/miramiku/Cypress/wiki/img/evidences/MagicAttributes.png)
+![](https://github.com/miramiku/Cypress/wiki/img/evidences/MagicAttributes.png)
 
 ## 状態異常耐性
 ````
@@ -200,8 +200,8 @@ Figure 10 （魔法属性）<br>
 精神系状態異常：睡眠 -> 沈黙 -> 魅了 -> 混乱 -> 恐怖
 ````
 
-Figure 11 （魔法属性）<br>
-![inMAG](https://github.com/miramiku/Cypress/wiki/img/evidences/Resists.png)
+Figure 11 （状態異常耐性）<br>
+![](https://github.com/miramiku/Cypress/wiki/img/evidences/Resists.png)
 
 ## フラグ
 ````
@@ -210,3 +210,15 @@ Unables: 売却不可 -> トレード不可 -> 略奪されない
 Blesses: 祝福されている -> 呪われている -> 使用後トレード不可
 ````
 
+Cypress では「売却不可」、「トレード不可」、「略奪されない」は装備のメタ情報として扱う。また「祝福されている」、「呪われている」、「使用後トレード不可」は装備付随情報として扱う。装備データ上は「トレード不可」と「使用後トレード不可」は排他的であり記載されている場合は、同じ位置にどちらかが記載されている。装備データでは「祝福されている」、「呪われている」は先頭に書かれているが Cypress では「使用後トレード不可」と合わせて後ろに持ってきている（根拠なし）。
+
+Figure 12 （不可フラグ）<br>
+![](https://github.com/miramiku/Cypress/wiki/img/evidences/DisableFlags.png)
+
+Figure 13 （祝福 -> 使用後トレード不可）<br>
+![](https://github.com/miramiku/Cypress/wiki/img/evidences/blessedNew.png)
+
+Figure 14 （呪い -> 使用後トレード不可）<br>
+![](https://github.com/miramiku/Cypress/wiki/img/evidences/cursedNew.png)
+
+Figure 13 および Figure 14 より 使用後トレード不可が最も後ろにくる。「祝福されている」と「呪われている」はおそらく排他的であるため同時につく装備は確認されていない。順序として「祝福されている」と最初においた。
