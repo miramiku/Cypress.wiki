@@ -1,16 +1,14 @@
 # 鍛錬シミュレーション 根拠データ
 
 ## 目次
-* [基本実装メモ](#基本実装メモ)
-* [鍛錬値データ](#鍛錬値データ)
-	* [性能（物理・魔法、攻撃力・防御力）](#性能（物理・魔法、攻撃力・防御力）)
-	* [耐久値・硬度・GP（数式）](#耐久値・硬度・GP（数式）)
-	* [重量](#重量)
-	* [弓・銃特有特性](#弓・銃特有特性)
+* [基本実装メモ](#basis)
+* [鍛錬値データ](#data)
+	* [性能（物理・魔法、攻撃力・防御力）](#quality)
+	* [耐久値・硬度・GP（数式）](#durability)
+	* [重量](#weight)
+	* [弓・銃特有特性](#ranged-weapons)
 
-
-
-## 基本実装メモ
+## <a name="basis"></a>基本実装メモ
 
 * 実装 -> 鍛錬による装備パラメータのシミュレート
 * 実装外 -> 鍛錬費用, 鍛錬成功率, 特殊鍛錬, 秘術
@@ -19,8 +17,8 @@
 * 鍛錬不可 -> Legend, Artifact
 * 鍛錬不可 -> 矢・銃弾
 
-## 鍛錬値データ
-### 性能（物理・魔法、攻撃力・防御力）
+## <a name="data"></a>鍛錬値データ
+### <a name="quality"></a>性能（物理・魔法、攻撃力・防御力）
 
 | 鍛錬値 |  +1  |  +2  |  +3  |  +4  |  +5  |  +6  |  +7  |  +8  |  +9  | +10  |
 |:-----:|-----:|-----:|-----:|-----:|-----:|-----:|-----:|-----:|-----:|-----:|
@@ -37,7 +35,7 @@
 > from: ぞぬ [@zonu_mabadi](https://twitter.com/zonu_mabadi)
 > tweet url: https://twitter.com/zonu_mabadi/status/578160979470462977
 
-### 耐久値・硬度・GP（数式）
+### <a name="durability"></a>耐久値・硬度・GP（数式）
 ![\displaystyle {\rm durability}_{F} = \left\lfloor base \times ( 1 + \frac{F}{10} ) \right\rfloor](http://chart.apis.google.com/chart?cht=tx&chl=%5Cdisplaystyle%7B%5Crm%20durability%7D_%7BF%7D%20%3D%20%5Cleft%5Clfloor%20base%20%5Ctimes%20(%201%20%2B%20%5Cfrac%7BF%7D%7B10%7D%20)%20%5Cright%5Crfloor)
 
 ![\displaystyle {\rm hardness}_{F} = base + \left\lfloor \frac{F}{5} \right\rfloor](http://chart.apis.google.com/chart?cht=tx&chl=%5Cdisplaystyle%20%7B%5Crm%20hardness%7D_%7BF%7D%20%3D%20base%20%2B%20%5Cleft%5Clfloor%20%5Cfrac%7BF%7D%7B5%7D%20%5Cright%5Crfloor)
@@ -47,7 +45,7 @@
 * GPの上昇量に関していくつか抜き取り検査をしたところ確からしいことを確認
 * 装飾品で耐久値・硬度が存在しないものは強化しても当然変化しない
 
-### 重量
+### <a name="weight"></a>重量
 | 鍛錬値 | ~ 0.19 |    ~ 0.39 |    ~ 0.99 |    ~ 1.99 |    ~ 3.99 |    4.00 ~ |
 |:-----:|-------:|----------:|----------:|----------:|----------:|----------:|
 |  +1   |      0 |         0 |         0 |         0 |         0 | **-0.10** |
@@ -64,7 +62,7 @@
 * 列は装備本来の重量
 * データがそろっている鍛錬値まで実装予定（現状+7まで）
 
-### 弓・銃特有特性
+### <a name="ranged-weapons"></a>弓・銃特有特性
 | 鍛錬値 | 射程距離 | 溜め性能（弓） |装着性能（銃） |
 |:-----:|--------:|------------:|------------:|
 |  +1   |     +10 |           0 |          +1 |

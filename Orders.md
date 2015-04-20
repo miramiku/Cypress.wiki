@@ -1,6 +1,19 @@
 # オーダー
 
-## 職業のオーダーとマスク
+## 目次
+* [職業のオーダーとマスク](#classes-and-masks)
+* [品質](#rarity)
+* [装備種別](#type)
+* [アライメント](#alignment)
+* [ソウルマテリアル](#soul-material)
+* [攻防](#offence-defense)
+* [物理属性](#physical-attributes)
+* [ステータス](#status)
+* [魔法属性](#magic-attributes)
+* [状態異常耐性](#bad-status)
+* [フラグ](#flag)
+
+## <a name="classes-and-masks"></a>職業のオーダーとマスク
 | 職業名       | 記号 | マスク値 |
 | :----------- | :--: | -------: |
 | ファイター   | FIG  |        1 |
@@ -34,7 +47,7 @@ FIG -> THI -> MAG -> PRI -> SAM -> NIN -> BIS -> LOR -> CLO
 最新の CLO が追加された位置から同様に末尾に追加されると推測した。
 現時点において Cypress には ALC は組み込まれておらず、実際の実装を待って適切な位置に必要であれば既存のプログラムも変更する。
 
-## 品質
+## <a name="rarity"></a>品質
 | 品質     | id 値 |
 | :------- | ----: |
 | Poor     |     0 |
@@ -46,7 +59,7 @@ FIG -> THI -> MAG -> PRI -> SAM -> NIN -> BIS -> LOR -> CLO
 
 レアリティ―の低い順から順序・ id 番号付け。公知の事実でありエビデンスなし。
 
-## 装備種別
+## <a name="type"></a>装備種別
 ````
 武器 -> 防具 -> 装飾品
 ````
@@ -138,13 +151,13 @@ Figure 6 （装飾品）<br>
 ![](https://github.com/miramiku/Cypress/wiki/img/evidences/AccessoriesOrder.png)
 
 
-## アライメント
+## <a name="alignment"></a>アライメント
 ````
 Lawful -> Chaos -> Neutral
 ````
 順序の根拠不明。中立を中央に持ってくるか？
 
-## ソウルマテリアル
+## <a name="soul-material"></a>ソウルマテリアル
 ````
 （生命） -> 輪廻 -> 秩序 -> 混沌
 ````
@@ -155,14 +168,14 @@ Figure 7 （ソウルマテリアル）<br>
 ![](https://github.com/miramiku/Cypress/wiki/img/evidences/SoulMaterialOrder.png)
 
 
-## 攻防
+## <a name="offence-defense"></a>攻防
 ````
 攻撃 -> 防御
 ````
 日本語の"攻防"の順。
 
 
-## 物理属性
+## <a name="physical-attributes"></a>物理属性
 ````
 斬 -> 打 -> 突
 ````
@@ -172,7 +185,7 @@ Figure 7 （ソウルマテリアル）<br>
 Figure 8 （物理属性）<br>
 ![](https://github.com/miramiku/Cypress/wiki/img/evidences/PhysicalAttributes.png)
 
-## ステータス
+## <a name="status"></a>ステータス
 ````
 HP -> MP -> (GP) -> (OD) -> STR -> VIT -> DEX -> AGI -> INT -> PIE -> LUK
 ````
@@ -182,7 +195,7 @@ HP -> MP -> (GP) -> (OD) -> STR -> VIT -> DEX -> AGI -> INT -> PIE -> LUK
 Figure 9 （ステータス特性）<br>
 ![](https://github.com/miramiku/Cypress/wiki/img/evidences/StatusProperties.png)
 
-## 魔法属性
+## <a name="magic-attributes"></a>魔法属性
 ````
 火 -> 水 -> 風 -> 地 -> 光 -> 闇
 ````
@@ -193,7 +206,7 @@ Figure 9 （ステータス特性）<br>
 Figure 10 （魔法属性）<br>
 ![](https://github.com/miramiku/Cypress/wiki/img/evidences/MagicAttributes.png)
 
-## 状態異常耐性
+## <a name="bad-status"></a>状態異常耐性
 ````
 身体系状態異常 -> 精神系状態異常
 身体系状態異常：毒 -> 麻痺 -> 石化 -> 気絶 -> 暗闇
@@ -203,7 +216,7 @@ Figure 10 （魔法属性）<br>
 Figure 11 （状態異常耐性）<br>
 ![](https://github.com/miramiku/Cypress/wiki/img/evidences/Resists.png)
 
-## フラグ
+## <a name="flag"></a>フラグ
 ````
 Unables -> Blesses
 Unables: 売却不可 -> トレード不可 -> 略奪されない

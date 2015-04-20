@@ -1,4 +1,17 @@
 # 整理番号
 
+## 決定式
+````
+( type × 100,000 ) + ( grade * 1000 ) + ( rarity * 100 ) + order
 
-=VLOOKUP(C2,code!$D$2:$E$62,2,FALSE)*100000+F2*1000+VLOOKUP(E2,code!$A$2:$B$7,2,FALSE)*100+B2
+装備種別（2桁） ＋ グレード（2桁） ＋ 品質（1桁） + オーダー（2桁）
+````
+
+装備種別と品質の数値は[オーダー](https://github.com/miramiku/Cypress/wiki/Orders)のページに記載されています。
+* [装備種別](https://github.com/miramiku/Cypress/wiki/Orders#type)
+* [品質](https://github.com/miramiku/Cypress/wiki/Orders#rarity)
+
+## オーダー
+オーダーを除く 3 つの整理番号決定要素で重複してしまうので手動で重複しないように数値を与えて整理番号の重複を回避しています。
+
+おちついたらオーダーの決定規則を考えたいと思っています。
