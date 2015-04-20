@@ -1,5 +1,7 @@
 # Cypress.Core APIs
 
+Cypress で中核となる定数とメソッドを定義している。
+
 ## API List
 * [Consts](#Consts)
 	* [`CYPRESS.CONSTS`](#CONSTS)
@@ -9,7 +11,7 @@
 	* [`CYPRESS.CONSTS.ALL_RECORDS`](#ALL_RECORDS)
 	* [`CYPRESS.COLUMN`](#COLUMN)
 	* [`CYPRESS.EQUIPMENT`](#EQUIPMENT)
-* [Method](#Method)
+* [Functions](#Functions)
 	* [`CYPRESS.search`](#search)
 
 ## <a name="Consts"></a>Consts
@@ -67,7 +69,7 @@ see also: [`CYPRESS.EQUIPMENT`](#EQUIPMENT)
 
 see also: [`CYPRESS.CONSTS.ALL_RECORDS`](#ALL_RECORDS)
 
-## <a name="Method"></a>Method
+## <a name="Functions"></a>Functions
 ### <a name="search"></a>`CYPRESS.search( request )`
 @param [*`function`*] `request` 検索条件<br>
 @return [*`Array`*] 整理番号の配列
