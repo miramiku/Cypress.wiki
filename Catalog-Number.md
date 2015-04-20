@@ -1,1 +1,4 @@
+# 整理番号
+
+
 =VLOOKUP(C2,code!$D$2:$E$62,2,FALSE)*100000+F2*1000+VLOOKUP(E2,code!$A$2:$B$7,2,FALSE)*100+B2
