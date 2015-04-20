@@ -21,15 +21,15 @@ Cypress で共通して用いる定数格納オブジェクト
 see also: [`CYPRESS.COLUMN`](#COLUMN), [`CYPRESS.EQUIPMENT`](#EQUIPMENT)
 
 ### <a name="GRADE"></a>`CYPRESS.CONSTS.CAP.GRADE`
-*[`Number`]* 現在実装されている装備の最高グレード数値
+[*`Number`*] 現在実装されている装備の最高グレード数値
 
 ### <a name="LEVEL"></a>`CYPRESS.CONSTS.CAP.LEVEL`
-*[`Number`]* 現在のレベルキャップ
+[*`Number`*] 現在のレベルキャップ
 
 ### <a name="CLASSMASK"></a>`CYPRESS.CONSTS.CLASSMASK`
-*[`Object`]* 各職業のマスク値
+[*`Object`*] 各職業のマスク値
 
-装備データベースに記載されいてる装備可能職業 (`COLUMN.CLASS`) の値とビット AND をとるり値が 0 以上ならば職が装備可能であると判定する。各マスクの参照名と具体的な値は [オーダー#職業のオーダーとマスク](https://github.com/miramiku/Cypress/wiki/Orders#classes-and-masks) 参照。
+装備データベースに記載されいてる装備可能職業 (`COLUMN.CLASS`) の値とビット AND をとり値が 0 以上ならば職が装備可能であると判定する。各マスクの参照名と具体的な値は [オーダー#職業のオーダーとマスク](https://github.com/miramiku/Cypress/wiki/Orders#classes-and-masks) 参照。
 ````javascript
 var CLASSMASK = CYPRESS.CONSTS.CLASSMASK,
 	requireMask = 5, // FIG と MAG のみ装備可。他職 装備不可。
@@ -43,25 +43,25 @@ if ( requireMask & CLASSMASK.FIG ) {
 }
 // outtext: FIG 装備可能
 
-// 参考演算子による使用例
+// 三項演算子による使用例
 outtext = requireMask & CLASSMASK.THI ? "THI 装備可能" : "THI 装備不可";
 // outtext: THI 装備不可
 ````
 
 ### <a name="ALL_RECORDS"></a>`CYPRESS.CONSTS.ALL_RECORDS`
-*[`Number`]* 装備データの全レコード数
+[*`Number`*] 装備データの全レコード数
 
 装備データベースを取得時にカウントされ格納される。
 
 see also: [`CYPRESS.EQUIPMENT`](#EQUIPMENT)
 
 ### <a name="COLUMN"></a>`CYPRESS.COLUMN`
-*[`Object`]* 装備レコード (*`Array`*) の添え字とコラム名の対応
+[*`Object`*] 装備レコード (*`Array`*) の添え字とコラム名の対応
 
 コラムの参照名や具体的な値は [データベース#コラム](https://github.com/miramiku/Cypress/wiki/Database#Column) を参照。
 
 ### <a name="EQUIPMENT"></a>`CYPRESS.EQUIPMENT`
-*[`Object`]* Cypress での装備データベース
+[*`Object`*] Cypress での装備データベース
 
 初期化時に**同期で** JSON 形式の装備データベースを取得して格納される。また、同時に装備データの件数もカウントして `CYPRESS.CONSTS.ALL_RECORDS` にカウントした値を格納する。
 
@@ -70,6 +70,6 @@ see also: [`CYPRESS.CONSTS.ALL_RECORDS`](#ALL_RECORDS)
 ## <a name="Method"></a>Method
 ### <a name="search"></a>`CYPRESS.search( request )`
 @param [*`function`*] `request` 検索条件<br>
-@return *[`Array`]* 整理番号の配列
+@return [*`Array`*] 整理番号の配列
 
 装備レコードを与えられ目的の条件に合致すれば `true` を返却する関数を引数に受け取り、合致した装備の整理番号の配列を返却する。
