@@ -81,7 +81,7 @@ see also:
 [*`Object`*] 弓の溜め性能の増加量、銃の装填性能の増加量を定義。オブジェクトのキーは装備種別名であり値は配列であり増加量が定義されている。配列の添え字と鍛錬値は対応している。
 
 ### <a name="STANDARD_LEVEL_FLOOR"></a>`CYPRESS.CONSTS.STANDARD_LEVEL_FLOOR`
-[*`Array`*] 標準の装備可能レベルの下限を定義している（装備可能レベルが標準より低いものまたは高いもを判別するため）。配列の添え字は `グレード - 1` と対応。
+[*`Array`*] 標準の装備可能レベルの下限を定義している（装備可能レベルが標準より低いものまたは高いもを判別するため）。配列の添え字は `グレード` と対応。
 
 ### <a name="ORDERS"></a>`CYPRESS.EQUIPMENT_STYLE.ORDERS`
 項目の表示順序を定義している。それぞれの順序と順序付けした根拠は [オーダー](https://github.com/miramiku/Cypress/wiki/Orders) を参照。

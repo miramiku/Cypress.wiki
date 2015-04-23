@@ -5,9 +5,9 @@ Cypress で中核となる定数とメソッドを定義している。
 ## API List
 * [Consts](#Consts)
 	* [`CYPRESS.CONSTS`](#CONSTS)
-	* [`CYPRESS.CONSTS.CAP.GRADE`](#GRADE)
-	* [`CYPRESS.CONSTS.CAP.LEVEL`](#LEVEL)
-	* [`CYPRESS.CONSTS.CLASSMASK`](#CLASSMASK)
+	* [`CYPRESS.CONSTS.CAPS.GRADE`](#GRADE)
+	* [`CYPRESS.CONSTS.CAPS.LEVEL`](#LEVEL)
+	* [`CYPRESS.CONSTS.CLASSMASKS`](#CLASSMASKS)
 	* [`CYPRESS.CONSTS.ALL_RECORDS`](#ALL_RECORDS)
 	* [`CYPRESS.COLUMN`](#COLUMN)
 	* [`CYPRESS.EQUIPMENT`](#EQUIPMENT)
@@ -22,23 +22,23 @@ Cypress で共通して用いる定数格納オブジェクト
 
 see also: [`CYPRESS.COLUMN`](#COLUMN), [`CYPRESS.EQUIPMENT`](#EQUIPMENT)
 
-### <a name="GRADE"></a>`CYPRESS.CONSTS.CAP.GRADE`
+### <a name="GRADE"></a>`CYPRESS.CONSTS.CAPS.GRADE`
 [*`Number`*] 現在実装されている装備の最高グレード数値
 
-### <a name="LEVEL"></a>`CYPRESS.CONSTS.CAP.LEVEL`
+### <a name="LEVEL"></a>`CYPRESS.CONSTS.CAPS.LEVEL`
 [*`Number`*] 現在のレベルキャップ
 
-### <a name="CLASSMASK"></a>`CYPRESS.CONSTS.CLASSMASK`
+### <a name="CLASSMASKS"></a>`CYPRESS.CONSTS.CLASSMASKS`
 [*`Object`*] 各職業のマスク値
 
 装備データベースに記載されいてる装備可能職業 (`COLUMN.CLASS`) の値とビット AND をとり値が 0 以上ならば職が装備可能であると判定する。各マスクの参照名と具体的な値は [オーダー#職業のオーダーとマスク](https://github.com/miramiku/Cypress/wiki/Orders#classes-and-masks) 参照。
 ````javascript
-var CLASSMASK = CYPRESS.CONSTS.CLASSMASK,
+var CLASSMASKS = CYPRESS.CONSTS.CLASSMASKS,
 	requireMask = 5, // FIG と MAG のみ装備可。他職 装備不可。
 	outtext = "";
 
 // if による使用例
-if ( requireMask & CLASSMASK.FIG ) {
+if ( requireMask & CLASSMASKS.FIG ) {
     outtext = "FIG 装備可能";
 } else {
     outtext = "FIG 装備不可";
@@ -46,7 +46,7 @@ if ( requireMask & CLASSMASK.FIG ) {
 // outtext: FIG 装備可能
 
 // 三項演算子による使用例
-outtext = requireMask & CLASSMASK.THI ? "THI 装備可能" : "THI 装備不可";
+outtext = requireMask & CLASSMASKS.THI ? "THI 装備可能" : "THI 装備不可";
 // outtext: THI 装備不可
 ````
 
