@@ -217,7 +217,7 @@ Cypress の UI 操作を主に行うクラス。 Cypress (Retrieval) におけ�
 
 see also:
 
-* CYPRESS.Forging(#Forging)
+* [*`CYPRESS.Forging`*](#Forging)
 
 ### <a name="getEquipmentName"></a>`CYPRESS.Manager.getEquipmentName()`
 @return [*`String`*] 装備名
