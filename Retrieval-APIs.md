@@ -235,13 +235,12 @@ UI から装備を抽出・検索を行う（カードの描写は行われな�
 
 
 ### <a name="setStatus"></a>`CYPRESS.Manager.setStatus( category, key, value )`
-@return [*`undefined`*]
-
 @param [*`String`*] `category` 分類<br>
 @param [*`String`*] `key` 項目<br>
-@param [*`*`*] `value` セットする値
+@param [*`*`*] `value` セットする値<br>
+@return [*`undefined`*]
 
-UI のチェックボックス・ラジオボックスを操作した内容を `CYPRESS.STATUS` にセットする。 `value` はチェックボックスの場合 [*`Boolean`*] となり、ラジオボタンの場合は [*`String`*] となる。ラジオボタンの場合 `value` に入る文字列と意味は以下の通り。
+UI のチェックボックス・ラジオボックスを操作した内容を `CYPRESS.STATUS` に値を設定する。 `value` はチェックボックスの場合 [*`Boolean`*] となり、ラジオボタンの場合は [*`String`*] となる。ラジオボタンの場合 `value` に入る文字列と意味は以下の通り。
 ````javascript
 "all",      // すべて
 "only",     // 該当するもののみ
@@ -250,7 +249,7 @@ UI のチェックボックス・ラジオボックスを操作した内容を `
 
 see also:
 
-* [CYPRESS.STATUS](#STATUS)
+* [`CYPRESS.STATUS`](#STATUS)
 
 ## <a name="Functions"></a>Functions
 ### <a name="getEquipmentCard"></a>`CYPRESS.getEquipmentCard( catalog )`
