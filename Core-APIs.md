@@ -71,7 +71,7 @@ see also: [`CYPRESS.CONSTS.ALL_RECORDS`](#ALL_RECORDS)
 
 ## <a name="Functions"></a>Functions
 ### <a name="search"></a>`CYPRESS.search( request )`
-@param [*`function`*] `request` 検索条件<br>
+@param [*`Function`*] `request` 検索条件<br>
 @return [*`Array`*] 整理番号の配列
 
 装備レコードを与えられ目的の条件に合致すれば `true` を返却する関数を引数に受け取り、合致した装備の整理番号の配列を返却する。
