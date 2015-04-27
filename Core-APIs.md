@@ -65,7 +65,9 @@ see also: [`CYPRESS.EQUIPMENT`](#EQUIPMENT)
 ### <a name="EQUIPMENT"></a>`CYPRESS.EQUIPMENT`
 [*`Object`*] Cypress での装備データベース
 
-初期化時に**同期で** JSON 形式の装備データベースを取得して格納される。また、同時に装備データの件数もカウントして `CYPRESS.CONSTS.ALL_RECORDS` にカウントした値を格納する。
+初期化時に**同期で** JSON 形式の装備データベースを取得して格納する。
+格納時に品質 (`COLUMN.RARITY`) と種別 (`COLUMN.TYPE`) は ID 値から文字列に変換する。
+また、同時に装備データの件数もカウントして `CYPRESS.CONSTS.ALL_RECORDS` にカウントした値を格納する。
 
 see also: [`CYPRESS.CONSTS.ALL_RECORDS`](#ALL_RECORDS)
 
