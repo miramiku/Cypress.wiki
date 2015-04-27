@@ -37,7 +37,7 @@ var CLASSMASKS = CYPRESS.CONSTS.CLASSMASKS,
 	requireMask = 5, // FIG と MAG のみ装備可。他職 装備不可。
 	outtext = "";
 
-// if による使用例
+/* if による使用例 */
 if ( requireMask & CLASSMASKS.FIG ) {
     outtext = "FIG 装備可能";
 } else {
@@ -45,7 +45,7 @@ if ( requireMask & CLASSMASKS.FIG ) {
 }
 // outtext: FIG 装備可能
 
-// 三項演算子による使用例
+/* 三項演算子による使用例 */
 outtext = requireMask & CLASSMASKS.THI ? "THI 装備可能" : "THI 装備不可";
 // outtext: THI 装備不可
 ````
