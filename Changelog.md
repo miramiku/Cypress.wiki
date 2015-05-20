@@ -1,6 +1,6 @@
 # 変更履歴
 
-* [2015-05-20] [v1.0.1] 細かな修正と実装 (Issues [#12](https://github.com/miramiku/Cypress/issues/12), [#13](https://github.com/miramiku/Cypress/issues/13), [#55](https://github.com/miramiku/Cypress/issues/55), [#57](https://github.com/miramiku/Cypress/issues/57), [#60](https://github.com/miramiku/Cypress/issues/60),)
+* [2015-05-20] [v1.0.1] 細かな修正と実装 (Issues [#12](https://github.com/miramiku/Cypress/issues/12), [#13](https://github.com/miramiku/Cypress/issues/13), [#55](https://github.com/miramiku/Cypress/issues/55), [#57](https://github.com/miramiku/Cypress/issues/57), [#60](https://github.com/miramiku/Cypress/issues/60))
 * [2015-05-20] [v1.0.0] 並べ替え機能実装
 * [2015-05-11] [v0.3.8] コピー用文字列のステータス名が小文字だった不具合を修
 * [2015-04-29] [v0.3.7] v0.3.6 の不具合修正
