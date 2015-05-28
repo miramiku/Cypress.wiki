@@ -171,13 +171,6 @@ see also:
 
 * [データベース](https://github.com/miramiku/Cypress/wiki/Database) - コラム定義名の記載元
 
-
-CYPRESS.SORT_CONFIG = {
-	category: "CATALOG",
-	key: "CATALOG",
-	order: "ASC"
-};
-
 ### <a name="STATUS"></a>`CYPRESS.STATUS`
 Cypres の UI におけるチェックボックスの on/off またはラジオボックスの値を保持。値参照時に毎回 UI から取得しなくてもいいように、UI 操作時にここに記録する。
 
