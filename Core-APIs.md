@@ -31,7 +31,8 @@ see also: [`CYPRESS.COLUMN`](#COLUMN), [`CYPRESS.EQUIPMENT`](#EQUIPMENT)
 ### <a name="CLASSMASKS"></a>`CYPRESS.CONSTS.CLASSMASKS`
 [*`Object`*] 各職業のマスク値
 
-装備データベースに記載されいてる装備可能職業 (`COLUMN.CLASS`) の値とビット AND をとり値が 0 以上ならば職が装備可能であると判定する。各マスクの参照名と具体的な値は [オーダー#職業のオーダーとマスク](https://github.com/miramiku/Cypress/wiki/Orders#classes-and-masks) 参照。
+装備データベースに記載されいてる装備可能職業 (`COLUMN.CLASS`) の値とビット AND をとり値が 0 を超えるならば職が装備可能であると判定する。各マスクの参照名と具体的な値は [オーダー#職業のオーダーとマスク](https://github.com/miramiku/Cypress/wiki/Orders#classes-and-masks) 参照。
+
 ````javascript
 var CLASSMASKS = CYPRESS.CONSTS.CLASSMASKS,
 	requireMask = 5, // FIG と MAG のみ装備可。他職 装備不可。
@@ -74,6 +75,16 @@ see also: [`CYPRESS.CONSTS.ALL_RECORDS`](#ALL_RECORDS)
 ## <a name="Functions"></a>Functions
 ### <a name="search"></a>`CYPRESS.search( request )`
 @param [*`Function`*] `request` 検索条件<br>
-@return [*`Array`*] 整理番号の配列
+@return [*`Array`*] 装備データオブジェクトの配列
 
-装備レコードを与えられ目的の条件に合致すれば `true` を返却する関数を引数に受け取り、合致した装備の整理番号の配列を返却する。
+装備レコードを与えられ目的の条件に合致すれば `true` を返却する関数を引数に受け取り、合致した装備のデータオブジェクトの配列を返却する。
+
+#### `装備データオブジェクト`
+
+````javascript
+{
+	catalog,   // Number 整理番号
+	forge,     // Number 鍛錬値
+	equipment  // Array  装備レコードのクローン
+}
+````

@@ -8,9 +8,9 @@
 ## <a name="column"></a>コラム
 | コラム定義名  | 実際の値 | データの型             | 意味                             | 備考                                                                     |
 | :------------ | -------: | :--------------------- | :------------------------------- | :----------------------------------------------------------------------- |
-| TYPE          |        0 | `list-string`          | 種別                             | 存在する装備種別の中から選択                                             |
+| TYPE          |        0 | `string`               | 種別                             | 存在する装備種別の中から選択（JSON 上ではコード数値）                    |
 | NAME          |        1 | `string`               | 装備名                           |                                                                          |
-| RARITY        |        2 | `list-string`          | 品質                             | 存在する品質名から選択                                                   |
+| RARITY        |        2 | `string`               | 品質                             | 存在する品質名から選択（JSON 上ではコード数値）                          |
 | GRADE         |        3 | `non-negative_integer` | グレード                         |                                                                          |
 | PHYSICAL      |        4 | `non-negative_integer` | 物理攻撃力・防御力               | 武器なら攻撃力、防具・装飾品なら防御力を表す                             |
 | MAGICAL       |        5 | `non-negative_integer` | 魔法攻撃力・防御力               | 武器なら攻撃力、防具・装飾品なら防御力を表す                             |
@@ -85,7 +85,7 @@
 case 1: 物理属性がすべて 0（3周年記念ウサギリュック/旅人の外套）<br>
 ![](https://github.com/miramiku/Cypress/wiki/img/evidences/PhysicalAttributesAllZero.png)
 
-case 2: 物理属性の合計が 100 を越えている（無用の杖）<br>
+case 2: 物理属性の合計が 100 を越えている（ささくれた杖/無用の杖）<br>
 ![](https://github.com/miramiku/Cypress/wiki/img/evidences/PhysicalAttributesOverOneHundred.png)
 
 case 3: 誤字（欲巣の杖と暁のメイス）<br>

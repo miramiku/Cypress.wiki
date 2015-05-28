@@ -27,6 +27,7 @@ Cypress でメイン機能となる装備の抽出・検索するページの定
 	* [`CYPRESS.EQUIPMENT_STYLE.REGEXP.WITHOUT_PHYSICAL_ATTRIBUTES`](#WITHOUT_PHYSICAL_ATTRIBUTES)
 	* [`CYPRESS.EQUIPMENT_STYLE.REGEXP.WITH_SPECIAL_PROPERTIES`](#WITH_SPECIAL_PROPERTIES)
 * [Fields](#Fields)
+	* [`CYPRESS.SORT_CONFIG`](#SORT_CONFIG)
 	* [`CYPRESS.STATUS`](#STATUS)
 	* [`CYPRESS.STATUS.rarity`](#rarity)
 	* [`CYPRESS.STATUS.class`](#class)
@@ -49,6 +50,7 @@ Cypress でメイン機能となる装備の抽出・検索するページの定
 	* [`CYPRESS.getEquipmentString( equipment )`](#getEquipmentString)
 	* [`CYPRESS.displayEquipmentCard( catalogs )`](#displayEquipmentCard)
 	* [`CYPRESS.makeRequest()`](#makeRequest)
+	* [`CYPRESS.makeCompareFunction()`](#makeCompareFunction)
 
 ## <a name="Consts"></a>Consts
 ### <a name="FORGING_DATA"></a>`CYPRESS.CONSTS.FORGING_DATA`
@@ -154,6 +156,28 @@ see also:
 [*`RegExp`*] 装備種別固有の属性を持つ正規表現
 
 ## <a name="Fields"></a>Fields
+
+### <a name="SORT_CONFIG"></a>`CYPRESS.SORT_CONFIG`
+Cypress の UI から選択したソート要求をここに記録する。キーは以下の3つである。
+
+* `category` 以下の3種類
+	* `CATALOG`: 整理番号順。（実質、装備種別準）
+	* `LAXICOGRAPHIC`: 文字列項目（辞書式配列を行う）
+	* `NUMERIC`: 順序・数値項目（順序項目は装備種別と品質のみ。ただし装備種別は `CATALOG` と同じなので実装は品質のみ）
+* `key` ソートするキー。コラム定義名を利用
+* `order` ソートの順序。 `ASC` と `DESC` の2種
+
+see also:
+
+* [データベース](https://github.com/miramiku/Cypress/wiki/Database) - コラム定義名の記載元
+
+
+CYPRESS.SORT_CONFIG = {
+	category: "CATALOG",
+	key: "CATALOG",
+	order: "ASC"
+};
+
 ### <a name="STATUS"></a>`CYPRESS.STATUS`
 Cypres の UI におけるチェックボックスの on/off またはラジオボックスの値を保持。値参照時に毎回 UI から取得しなくてもいいように、UI 操作時にここに記録する。
 
@@ -293,3 +317,12 @@ UI から検索条件の生成する。
 see also:
 
 * [`CYPRESS.search()`](https://github.com/miramiku/Cypress/wiki/Core-APIs#search) - `CYPRESS.makeRequest()` は `CYPRESS.search()` の引数となる関数を生成する
+
+### <a name="makeCompareFunction"></a>`CYPRESS.makeCompareFunction()`
+@return [*`Function`*] `Array.sort()` 用の比較関数
+
+装備カードの表示順序を決定する比較関数を生成する。
+
+see also:
+
+* [`CYPRESS.SORT_CONFIG`](#SORT_CONFIG) - 関数生成に際し引数のような振る舞いを行うフィールド
