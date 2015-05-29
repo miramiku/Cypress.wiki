@@ -3,7 +3,7 @@
 ## 目次
 * [職業のオーダーとマスク](#classes-and-masks)
 * [品質](#rarity)
-* [装備種別](#type)
+* [装備分類](#type)
 * [アライメント](#alignment)
 * [ソウルマテリアル](#soul-material)
 * [攻防](#offence-defense)
@@ -55,12 +55,12 @@ FIG -> THI -> MAG -> PRI -> SAM -> NIN -> BIS -> LOR -> CLO
 
 レアリティ―の低い順から順序・ id 番号付け。公知の事実でありエビデンスなし。
 
-## <a name="type"></a>装備種別
+## <a name="type"></a>装備分類
 ````
 武器 -> 防具 -> 装飾品
 ````
 
-| 装備種別 | 種別 id | 備考             |
+| 装備分類 | 分類 id | 備考             |
 | :------- | ------: | :--------------- |
 |          |       0 |                  |
 | 暗器     |       1 | 武器             |
@@ -124,7 +124,7 @@ FIG -> THI -> MAG -> PRI -> SAM -> NIN -> BIS -> LOR -> CLO
 | ベルト   |      59 | ベルト           |
 |          |      60 | _&lt;予約域&gt;_ |
 
-装備種別の順序はオークションの「検索条件」を元にしている。
+装備分類の順序はオークションの「検索条件」を元にしている。
 
 Figure 3 （大分類）<br>
 ![](https://github.com/miramiku/Cypress/wiki/img/evidences/TypeMjorOrder.png)
@@ -136,7 +136,7 @@ Figure 4 （武器）<br>
 ![](https://github.com/miramiku/Cypress/wiki/img/evidences/WeaponsOrder.png)
 
 ※ 順序変更：矢・銃弾<br>
-矢と銃弾はそれぞれ弓と銃に密接に関連する装備種別であるためそれぞれ隣接させた。
+矢と銃弾はそれぞれ弓と銃に密接に関連する装備分類であるためそれぞれ隣接させた。
 
 Figure 5 （防具）<br>
 ![](https://github.com/miramiku/Cypress/wiki/img/evidences/GuardsOrder.png)

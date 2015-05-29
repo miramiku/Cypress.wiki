@@ -64,7 +64,7 @@ see also:
 [*`Array`*] 物理/魔法・攻撃力/防御力に関する係数を記載。`0`（未強化）起点で配列の添え字と鍛錬値に対応。 e.g. 鍛錬値 `+5` の係数は `FORGING_DATA.QUALITY[ 5 ]` に定義されている。
 
 ### <a name="GP"></a>`CYPRESS.CONSTS.FORGING_DATA.GP`
-[*`Object`*] GP の盾種別による公差を定義。参照名は種別名で定義。
+[*`Object`*] GP の盾分類による公差を定義。参照名は分類名で定義。
 
 ### <a name="WEIGHT"></a>`CYPRESS.CONSTS.FORGING_DATA.WEIGHT`
 [*`Array`*] 重量の鍛錬値による減少量を定義。減少量は正整数により定義されているので、ベース重量から減算して鍛錬済の値を求める。また、装備のベース重量によりクラス分けされている。各クラス内の配列の添え字は鍛錬値と対応。 e.g. ベースとなる重量が `1.5` の装備が鍛錬値 `+5` の重量減少量は `WEIGHT[ 2 ][ 5 ]` に定義されている。
@@ -81,7 +81,7 @@ see also:
 [*`Array`*] 弓・銃の鍛錬値による射程距離の増加量を記載。配列の添え字と鍛錬値は対応している。
 
 ### <a name="SPECIAL_QUALITY"></a>`CYPRESS.CONSTS.FORGING_DATA.SPECIAL_QUALITY`
-[*`Object`*] 弓の溜め性能の増加量、銃の装填性能の増加量を定義。オブジェクトのキーは装備種別名であり値は配列であり増加量が定義されている。配列の添え字と鍛錬値は対応している。
+[*`Object`*] 弓の溜め性能の増加量、銃の装填性能の増加量を定義。オブジェクトのキーは装備分類名であり値は配列であり増加量が定義されている。配列の添え字と鍛錬値は対応している。
 
 ### <a name="STANDARD_LEVEL_FLOOR"></a>`CYPRESS.CONSTS.STANDARD_LEVEL_FLOOR`
 [*`Array`*] 標準の装備可能レベルの下限を定義している（装備可能レベルが標準より低いものまたは高いもを判別するため）。配列の添え字は `グレード` と対応。
@@ -132,7 +132,7 @@ see also:
 * [オーダー#フラグ](https://github.com/miramiku/Cypress/wiki/Orders#flag)
 
 ### <a name="REGEXP"></a>`CYPRESS.EQUIPMENT_STYLE.REGEXP`
-装備種別による条件分岐の判定で用いる正規表現を定義。未知の装備種別で判別しても誤判定されないように完全一致するように定義。
+装備分類による条件分岐の判定で用いる正規表現を定義。未知の装備分類で判別しても誤判定されないように完全一致するように定義。
 
 ### <a name="DISABLE_FORGE"></a>`CYPRESS.EQUIPMENT_STYLE.REGEXP.DISABLE_FORGE`
 [*`RegExp`*] 鍛錬できない **グレード** の正規表現
@@ -153,7 +153,7 @@ see also:
 [*`RegExp`*] 物理属性を持たない装備の正規表現
 
 ### <a name="WITH_SPECIAL_PROPERTIES"></a>`CYPRESS.EQUIPMENT_STYLE.REGEXP.WITH_SPECIAL_PROPERTIES`
-[*`RegExp`*] 装備種別固有の属性を持つ正規表現
+[*`RegExp`*] 装備分類固有の属性を持つ正規表現
 
 ## <a name="Fields"></a>Fields
 
@@ -161,9 +161,9 @@ see also:
 Cypress の UI から選択したソート要求をここに記録する。キーは以下の3つである。
 
 * `category` 以下の3種類
-	* `CATALOG`: 整理番号順（実質、装備種別順）
+	* `CATALOG`: 整理番号順（実質、装備分類順）
 	* `LAXICOGRAPHIC`: 文字列項目（辞書式配列を行う）
-	* `NUMERIC`: 順序・数値項目（順序項目は装備種別と品質のみ。ただし装備種別は `CATALOG` と同じなので実装は品質のみ）
+	* `NUMERIC`: 順序・数値項目（順序項目は装備分類と品質のみ。ただし装備分類は `CATALOG` と同じなので実装は品質のみ）
 * `key` ソートするキー。コラム定義名を利用
 * `order` ソートの順序。 `ASC` と `DESC` の2種
 
@@ -183,7 +183,7 @@ Cypres の UI におけるチェックボックスの on/off またはラジオ�
 [*`Object`*] 職業の on/off 情報を保持
 
 ### <a name="type"></a>`CYPRESS.STATUS.type`
-[*`Object`*] 装備種別の on/off 情報を保持
+[*`Object`*] 装備分類の on/off 情報を保持
 
 ### <a name="flag"></a>`CYPRESS.STATUS.flag`
 [*`Object`*] フラグのチェック情報を保持
@@ -193,10 +193,10 @@ Cypres の UI におけるチェックボックスの on/off またはラジオ�
 Cypress における装備データ構築に関して共通する処理をまとめたクラス
 
 ### <a name="isWeapon"></a>`CYPRESS.BuilderUtils.isWeapon( type )`
-@param [*`String`*] `type` 装備種別<br>
-@return [*`Boolean`*] 装備種別が武器なら `true` を返す
+@param [*`String`*] `type` 装備分類<br>
+@return [*`Boolean`*] 装備分類が武器なら `true` を返す
 
-装備種別が武器なら物理・魔法性能 (`COLUMN.PHYSICAL, COLUMN.MAGICAL`) が「攻撃力」の扱いになる。また、種別が防具または装飾品なら「防御力」の扱いになるため、その条件分岐の判断に用いる。
+装備分類が武器なら物理・魔法性能 (`COLUMN.PHYSICAL, COLUMN.MAGICAL`) が「攻撃力」の扱いになる。また、分類が防具または装飾品なら「防御力」の扱いになるため、その条件分岐の判断に用いる。
 
 ### <a name="Forging"></a>`CYPRESS.Forging`
 鍛錬シミュレーションに関するクラス。純粋にデータだけを扱う `Forging.getForgedEquipment()` (Model) と HTML の操作を行う `Forging.rewriteEquipmentCard()` (View) がある。 UI のコントロールは [`Manager.forging()`](#Mforging) にされている。このクラスでは、装備レコードに対して鍛錬可否の検査を行っていない。そのため、通常では鍛錬できない装備であっても適切な引数を与えるとその装備の鍛錬シミュレートは可能である。
