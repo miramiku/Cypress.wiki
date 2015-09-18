@@ -19,7 +19,7 @@
 | ![][CoolGray7]   | PANTONE Cool Gray 7 CP              | [透過] Normal / Standard UI Color | 灰。他の品質の色と同程度の明度                            |
 | ![][620]         | PANTONE 620 CP                      | [透過] Good                       | ゴールド。Poor と補色関係                                 |
 | ![][2925]        | PANTONE 2925 CP                     | [透過] Master                     | 青。Epic と類型色 かつ Other と補色                       |
-| ![][2925]        | PANTONE 2925 CP                     | [透過] Epic                       | 明るい紫。Master の類型色                                    |
+|                  | PANTONE 2925 CP                     | [透過] Epic                       | 明るい紫。Master の類型色                                    |
 | ![][348]         | PANTONE 348 CP                      | [透過] Legend                     | 緑。Artifact と補色関係                                   |
 | ![][7418]        | PANTONE 7418 CP                     | [透過] Artifact                   | 赤。Legend と補色関係                                   |
 |                  | PANTONE 7618 CP                     | [透過] Other                      | 橙。Master の補色 |
