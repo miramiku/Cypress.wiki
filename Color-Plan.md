@@ -15,12 +15,14 @@
 | ![][backgroundA] | _cardBackgroundA_                   | [透過] カード背景左側             | 黒。30% 透過                                              |
 | ![][backgroundB] | _cardBackgroundB_                   | [透過] カード背景右側             | 黒。90% 透過                                              |
 | ![][16-1731]     | PANTONE 16-1731 TPX Strawberry Pink | [透過] Usage Color                | 品質にない色。好みで決めた。60% 透過                      |
-| ![][513]         | PANTONE 513 CP                      | [透過] Poor                       | 紫。Good と補色関係                                       |
+| ![][513]         | PANTONE 513 CP                      | [透過] Poor                       | 濃い紫。Good と補色関係                                       |
 | ![][CoolGray7]   | PANTONE Cool Gray 7 CP              | [透過] Normal / Standard UI Color | 灰。他の品質の色と同程度の明度                            |
 | ![][620]         | PANTONE 620 CP                      | [透過] Good                       | ゴールド。Poor と補色関係                                 |
-| ![][2925]        | PANTONE 2925 CP                     | [透過] Master                     | 青。（他色と関係なし）                                    |
+| ![][2925]        | PANTONE 2925 CP                     | [透過] Master                     | 青。Epic と類型色 かつ Other と補色                       |
+| ![][2925]        | PANTONE 2925 CP                     | [透過] Epic                       | 明るい紫。Master の類型色                                    |
 | ![][348]         | PANTONE 348 CP                      | [透過] Legend                     | 緑。Artifact と補色関係                                   |
 | ![][7418]        | PANTONE 7418 CP                     | [透過] Artifact                   | 赤。Legend と補色関係                                   |
+|                  | PANTONE 7618 CP                     | [透過] Other                      | 橙。Master の補色 |
 
 ※ 文字色は濃い背景であるから実際ではここのカラーチップで見えるよりより暗く見えてしまう
 
