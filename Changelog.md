@@ -1,4 +1,5 @@
 # 変更履歴
+* [2016-08-02] [v2.1.7] 銃の鍛錬データ追加
 * [2016-07-14] [v2.1.6] 装備データをコピーテキストを一部修正 [#101](https://github.com/miramiku/Cypress/issues/101)
 * [2016-07-08] [v2.1.5] 「衣服」という分類はそもそも存在しないため削除 [#98](https://github.com/miramiku/Cypress/issues/98)
 * [2016-04-19] [v2.1.4] 品質によるソートがうまくいかなかった不具合修正 [#95](https://github.com/miramiku/Cypress/issues/95)
